@@ -126,7 +126,7 @@ body.auth-page,
   overflow: hidden;
   width: 850px;
   max-width: 100%;
-  min-height: 480px;
+  min-height: 550px;
   flex-shrink: 0;
   border: 1px solid var(--border, #e5e7eb);
   z-index: 10;
@@ -199,6 +199,25 @@ body.auth-page,
   z-index: 1;
   pointer-events: none;
   transform: translateX(0) scale(0.95);
+  padding: 26px 40px;
+}
+
+.sign-up-panel .auth-subtitle {
+  margin-bottom: 14px;
+}
+
+.sign-up-panel .input-group {
+  margin-bottom: 10px;
+}
+
+.sign-up-panel .input-field {
+  padding: 11px 14px;
+}
+
+.sign-up-panel .terms-agreement-group {
+  margin: 6px 0 14px;
+  font-size: 0.78rem;
+  line-height: 1.35;
 }
 
 /* When in Sign Up Mode (Active) */
